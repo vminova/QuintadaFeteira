@@ -1,0 +1,6 @@
+{
+  "name": "Quinta da Feteira — Estúdio Imobiliário",
+  "description": "Galeria de fotografias limpas, descrições sem referências externas e vídeo promocional para Facebook da moradia em Feteira, Alvaiázere.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

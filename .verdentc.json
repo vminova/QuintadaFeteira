@@ -1,0 +1,10 @@
+{
+  "deploy": {
+    "type": "static",
+    "rootDir": ".",
+    "installCmd": "npx --yes bun install --frozen-lockfile",
+    "buildCmd": "npm run build",
+    "outputDir": "dist",
+    "entryFile": "index.html"
+  }
+}
